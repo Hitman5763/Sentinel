@@ -1,0 +1,9 @@
+services:
+  sentinel:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: sentinel
+    volumes:
+      - ./src:/app/src
+    working_dir: /app
